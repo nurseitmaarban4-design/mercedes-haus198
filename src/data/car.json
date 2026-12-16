@@ -1,0 +1,134 @@
+{
+  "name": "300 SL Roadster",
+  "chassis": "W198 II",
+  "years": [
+    1957,
+    1963
+  ],
+  "era": "1950s",
+  "body": "Родстер",
+  "color": "Silver Grey Metallic, салон из красной кожи",
+  "tagline": "Гран-турер, в котором гоночный кузов научился путешествовать.",
+  "summary": "Открытая версия 300 SL с переработанной трубчатой рамой и обычными дверями. Под капотом — M198 с непосредственным механическим впрыском Bosch, наклонённый на 50°, чтобы капот остался низким.",
+  "engine": {
+    "code": "M198",
+    "layout": "Рядная 6, SOHC",
+    "displacement": 2996,
+    "power": "215 л.с. (158 кВт) при 5 800 об/мин",
+    "powerHp": 215,
+    "fuel": "Механический непосредственный впрыск Bosch"
+  },
+  "transmission": "4-ступенчатая механическая",
+  "topSpeed": "до 250 км/ч*",
+  "topSpeedKmh": 250,
+  "zeroTo100": "≈ 9–10 с",
+  "weight": "≈ 1 330 кг",
+  "production": 1858,
+  "image": "cars/ext-threequarter.webp",
+  "gallery": [
+    "cars/ext-threequarter.webp",
+    "cars/ext-profile.webp",
+    "environments/hero-courtyard.webp",
+    "interiors/detail-interior.webp",
+    "cars/gal-engine.webp",
+    "interiors/gal-seat.webp",
+    "environments/hero-driveway.webp",
+    "cars/ext-front.webp",
+    "cars/ext-taillight.webp",
+    "environments/hero-archway.webp",
+    "cars/ext-wheel.webp",
+    "environments/hero-alpine.webp"
+  ],
+  "story": [
+    {
+      "year": "1952",
+      "text": "Гоночный W194 занимает первые два места в Ле-Мане и выигрывает Carrera Panamericana. Трубчатая рама и высокие пороги станут генетикой 300 SL."
+    },
+    {
+      "year": "1954",
+      "text": "Серийный 300 SL Coupé с дверями «крыло чайки» показан в Нью-Йорке — по инициативе импортёра Макса Хоффмана."
+    },
+    {
+      "year": "1957",
+      "text": "Премьера Roadster в Женеве: опущенные пороги, обычные двери, задняя подвеска с низкой точкой качания."
+    },
+    {
+      "year": "1961",
+      "text": "Дисковые тормоза на всех колёсах и алюминиевый блок цилиндров в поздних сериях."
+    },
+    {
+      "year": "1963",
+      "text": "Производство завершено. Собрано 1 858 родстеров — каждый уникален комплектацией."
+    }
+  ],
+  "highlights": [
+    "Трубчатая пространственная рама",
+    "Непосредственный впрыск Bosch",
+    "Дисковые тормоза с 1961 года"
+  ],
+  "chapters": [
+    {
+      "id": "front",
+      "title": "Лицо",
+      "text": "Широкая решётка с крупной звездой и «бровями» над колёсными арками. Европейские фары Bosch под общими стёклами.",
+      "image": "cars/ext-front.webp"
+    },
+    {
+      "id": "vents",
+      "title": "Жабры",
+      "text": "Хромированные рёбра на передних крыльях — самая узнаваемая деталь 300 SL, связанная с вентиляцией моторного отсека.",
+      "image": "cars/ext-vent.webp"
+    },
+    {
+      "id": "line",
+      "title": "Линия двери",
+      "text": "У родстера пороги опущены, а двери — обычные. Ради этого трубчатую раму переработали в районе кокпита.",
+      "image": "cars/ext-door.webp"
+    },
+    {
+      "id": "rear",
+      "title": "Корма",
+      "text": "Вертикальные фонари, мягкий свес и хромированные клыки бампера. Под крышкой багажника — запасное колесо и бак.",
+      "image": "cars/ext-rear.webp"
+    }
+  ],
+  "interior": [
+    {
+      "image": "interiors/detail-interior.webp",
+      "title": "Панель приборов",
+      "text": "Тахометр и спидометр VDO, тонкий обод руля."
+    },
+    {
+      "image": "interiors/gal-seat.webp",
+      "title": "Сиденья",
+      "text": "Красная кожа, продольная прострочка."
+    },
+    {
+      "image": "interiors/spec-wheel.webp",
+      "title": "Руль",
+      "text": "Обод цвета слоновой кости и хромированное кольцо сигнала."
+    }
+  ],
+  "materials": [
+    {
+      "image": "textures/tex-brushed.webp",
+      "title": "Матовый алюминий",
+      "text": "Клапанная крышка и детали моторного отсека."
+    },
+    {
+      "image": "cars/ext-bumper.webp",
+      "title": "Полированный хром",
+      "text": "Бамперы, клыки и молдинги, перехромированные слоями."
+    },
+    {
+      "image": "textures/tex-leather.webp",
+      "title": "Кожа Burgundy",
+      "text": "Выделка и шаг строчки — по заводским образцам."
+    },
+    {
+      "image": "textures/tex-stone.webp",
+      "title": "Камень шоурума",
+      "text": "Тёмный гранит пола, в котором отражается кузов."
+    }
+  ]
+}
